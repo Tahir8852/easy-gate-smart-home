@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smarthomeauh.netlify.app/sitemap.xml

@@ -1,27 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-    <loc>https://easygate.netlify.app/</loc>
+    <loc>https://smarthomeauh.netlify.app/D-link</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/DSPPA</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/EZVIZ</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/GOOGLE%20NEST%20AC%20SMART%20THERMOSTATE</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/aruba</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/boss</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/cctv</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/dahua</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/hikvision</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/honeywell</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/sliding-gate.html</loc>
+    <loc>https://smarthomeauh.netlify.app/ip.com</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/swing-gate.html</loc>
+    <loc>https://smarthomeauh.netlify.app/pro%20sound</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/cctv.html</loc>
+    <loc>https://smarthomeauh.netlify.app/provision</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/sound-system.html</loc>
+    <loc>https://smarthomeauh.netlify.app/rujji</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/wifi.html</loc>
+    <loc>https://smarthomeauh.netlify.app/samsung</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://easygate.netlify.app/smart-home-automation-system.html</loc>
+    <loc>https://smarthomeauh.netlify.app/sliding-gate</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://smarthomeauh.netlify.app/smart-home-automation-system</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/sound-system</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/swing-gate</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/tplink</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/unifi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/unv</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/wifi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smarthomeauh.netlify.app/yamaha</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
